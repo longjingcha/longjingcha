@@ -12,32 +12,35 @@
 
 ---
 
-## 我正在主推的三个项目
+## 项目实践
 
-<table>
-<tr>
-<td width="33%" valign="top">
-<a href="https://github.com/longjingcha/yolov8skill"><img src="https://raw.githubusercontent.com/longjingcha/yolov8skill/main/docs/assets/skill-design-banner.jpg" alt="YOLOv8 Skill：视频采集、自动标注、训练、预测与实时展示" width="100%"></a>
-<h3>01 · YOLOv8 Skill</h3>
-<p>把视觉项目工作流整理成 Agent 可调用的 Skill，覆盖项目初始化、环境检查、训练验证、模型对照与预测；继续完善采集、标注复核和部署闭环。</p>
-<p><a href="https://github.com/longjingcha/yolov8skill">查看项目 →</a></p>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/longjingcha/pangu-skill"><img src="https://raw.githubusercontent.com/longjingcha/pangu-skill/main/assets/hero.gif" alt="盘古 Skill：把人物、领域知识与判断结构变成可调用工具" width="100%"></a>
-<h3>02 · 盘古 Skill</h3>
-<p>不只提炼一个人的表达，也把人物协议、领域知识和判断结构整理成可调用工具，面向多种兼容 Agent Runtime。</p>
-<p><a href="https://github.com/longjingcha/pangu-skill">查看项目 →</a></p>
-</td>
-<td width="33%" valign="top">
-<a href="projects/creator-radar.md"><img src="assets/creator-radar-banner-zh.png" alt="Creator Radar：把国内外信息筛成每天能用的简报" width="100%"></a>
-<h3>03 · Creator Radar 创作雷达</h3>
-<p>从公开来源收集创作线索，按主题和证据筛选、去重，再整理成每日简报，帮创作者更快发现值得跟进的选题。</p>
-<p><a href="projects/creator-radar.md">了解项目 →</a></p>
-</td>
-</tr>
-</table>
+### YOLOv8 Skill
 
-> 项目图直接对应各自项目：YOLO Skill Design 原图、盘古 Skill 项目动画、Creator Radar 中文横幅。
+<p align="center"><a href="https://github.com/longjingcha/yolov8skill"><img src="https://raw.githubusercontent.com/longjingcha/yolov8skill/main/docs/assets/skill-design-banner.jpg" alt="YOLOv8 Skill：视频采集、自动标注、训练、预测与实时展示" width="100%"></a></p>
+
+把视觉项目工作流整理成 Agent 可调用的 Skill，覆盖项目初始化、环境检查、训练验证、模型对照与预测；继续完善采集、标注复核和部署闭环。
+
+[查看 YOLOv8 Skill →](https://github.com/longjingcha/yolov8skill)
+
+---
+
+### 盘古 Skill
+
+<p align="center"><a href="https://github.com/longjingcha/pangu-skill"><img src="https://raw.githubusercontent.com/longjingcha/pangu-skill/main/assets/hero.gif" alt="盘古 Skill：把人物、领域知识与判断结构变成可调用工具" width="100%"></a></p>
+
+不只提炼一个人的表达，也把人物协议、领域知识和判断结构整理成可调用工具，面向多种兼容 Agent Runtime。
+
+[查看盘古 Skill →](https://github.com/longjingcha/pangu-skill)
+
+---
+
+### Creator Radar 创作雷达
+
+<p align="center"><a href="projects/creator-radar.md"><img src="assets/creator-radar-banner-zh.png" alt="Creator Radar：把国内外信息筛成每天能用的简报" width="100%"></a></p>
+
+从公开来源收集创作线索，按主题和证据筛选、去重，再整理成每日简报，帮创作者更快发现值得跟进的选题。
+
+[了解 Creator Radar →](projects/creator-radar.md)
 
 ---
 
